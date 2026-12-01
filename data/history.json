@@ -1462,5 +1462,31 @@
     "threads_post_ids": [
       "18029635499927776"
     ]
+  },
+  {
+    "timestamp": "2026-12-01T22:22:19.359608+00:00",
+    "slot": "morning",
+    "date": "2026-12-01T22:22:19.359236+00:00",
+    "weekday": "tuesday",
+    "pillar": "marketing_case_study",
+    "industry": null,
+    "entity": "Amul girl",
+    "topic": "Mascot design for outdoor media",
+    "hook_pattern": "Quiet Pattern",
+    "format": "short_insight",
+    "topic_tag": "Marketing",
+    "is_trend_jack": false,
+    "critique_score": 8.0,
+    "critique_reason": "hook=7 (Short and punchy, though slightly abstract; it sets the stage well for a design insight.) | spec=9 (Cites Verghese Kurien and the specific operational constraint of hand-painted hoardings.) | orig=8 (Connects a classic Indian brand icon to a modern product design principle of scalability.) | voice=8 (Clean, direct, and avoids corporate jargon; sounds like a founder observing a local pattern.) | share=8 (High-signal insight for designers and brand builders that feels like a 'must-save' mental model.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "Great branding survives on extreme constraints. Verghese Kurien required the Amul girl mascot to be easy to draw for frequent hand-painted outdoor hoardings. Simple assets scale better than complex ones because they adapt to any medium without losing their core identity."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18117281600137215"
+    ]
   }
 ]
