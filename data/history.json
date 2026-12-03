@@ -1488,5 +1488,31 @@
     "threads_post_ids": [
       "18117281600137215"
     ]
+  },
+  {
+    "timestamp": "2026-12-03T17:37:15.281056+00:00",
+    "slot": "night",
+    "date": "2026-12-03T17:37:15.280601+00:00",
+    "weekday": "thursday",
+    "pillar": "business_strategy",
+    "industry": null,
+    "entity": "In-N-Out Burger",
+    "topic": "Scaling distribution centers before entering new markets",
+    "hook_pattern": "Myth vs Reality",
+    "format": "mini_case_study",
+    "topic_tag": "Startups",
+    "is_trend_jack": false,
+    "critique_score": 7.2,
+    "critique_reason": "hook=7 (Punchy six-word command that stops the scroll with a direct strategic directive.) | spec=8 (Lists exact geographic locations of In-N-Out's actual distribution centers.) | orig=6 (Solid operational truth, though supply chain-first expansion is well-documented startup lore.) | voice=8 (Clean, authoritative, zero fluff, reads like a sharp operator sharing a hard rule.) | share=7 (Good mental model for founders expanding too fast, likely to be screenshotted.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "Scale logistics before touching new cities.\n\nIn-N-Out Burger opened distribution facilities in Lathrop, California, Phoenix, Arizona, Draper, Utah, Dallas, Texas, and Colorado Springs, Colorado to provide for potential future expansion into other parts of the country.\n\nControl the supply chain first so growth never breaks the product."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "17920254552492948"
+    ]
   }
 ]

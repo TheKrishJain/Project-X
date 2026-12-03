@@ -171,12 +171,12 @@
     "topic_tag": "AI",
     "slot": "morning",
     "length": 120,
-    "views": 250,
+    "views": 251,
     "likes": 0,
     "replies": 4,
     "reposts": 0,
     "quotes": 0,
-    "score": 310,
+    "score": 311,
     "sample_text": "Unstructured text is the next legacy data format. Founders often build pipelines that break when LLMs change their tone."
   },
   {
@@ -298,11 +298,11 @@
     "slot": "night",
     "length": 54,
     "views": 452,
-    "likes": 1,
+    "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 457,
+    "score": 452,
     "sample_text": "Inventing the future kills the current business model."
   },
   {
@@ -315,12 +315,12 @@
     "topic_tag": "Business",
     "slot": "morning",
     "length": 294,
-    "views": 23,
+    "views": 26,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 23,
+    "score": 26,
     "sample_text": "Identity is not a binary toggle.\n\nThe Aadhaar app launched on 28 January 2026 allows users to share identity credentials selectively. Verifi"
   },
   {
@@ -333,12 +333,12 @@
     "topic_tag": "Startups",
     "slot": "morning",
     "length": 134,
-    "views": 317,
+    "views": 318,
     "likes": 0,
     "replies": 4,
     "reposts": 0,
     "quotes": 0,
-    "score": 377,
+    "score": 378,
     "sample_text": "Distressed assets hide the most valuable talent. Founders often overlook broken companies that sit on massive, dormant infrastructure."
   },
   {
@@ -387,12 +387,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 144,
-    "views": 69,
+    "views": 73,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 69,
+    "score": 73,
     "sample_text": "Simplicity hides the danger of removing too much. Essential features are often the only thing keeping a product from being seen as a comprom"
   },
   {
@@ -412,5 +412,41 @@
     "quotes": 0,
     "score": 111,
     "sample_text": "Scale requires building your own pipes. Owning the underlying infrastructure creates a moat that competitors cannot easily bypass. True leve"
+  },
+  {
+    "post_id": "18029635499927776",
+    "timestamp": "2026-11-27T23:43:03.149711+00:00",
+    "topic": "Strategic diversification through technological innovation",
+    "pillar": "business_strategy",
+    "hook": "Short Story Opener",
+    "format": "short_insight",
+    "topic_tag": "Startups",
+    "slot": "night",
+    "length": 240,
+    "views": 184,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "score": 184,
+    "sample_text": "Growth often hides in your existing technical stack. Fujifilm developed computed radiography to reduce radiation exposure for both technicia"
+  },
+  {
+    "post_id": "18117281600137215",
+    "timestamp": "2026-12-01T22:22:19.359608+00:00",
+    "topic": "Mascot design for outdoor media",
+    "pillar": "marketing_case_study",
+    "hook": "Quiet Pattern",
+    "format": "short_insight",
+    "topic_tag": "Marketing",
+    "slot": "morning",
+    "length": 271,
+    "views": 62,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "score": 67,
+    "sample_text": "Great branding survives on extreme constraints. Verghese Kurien required the Amul girl mascot to be easy to draw for frequent hand-painted o"
   }
 ]
