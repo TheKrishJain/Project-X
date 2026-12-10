@@ -1514,5 +1514,39 @@
     "threads_post_ids": [
       "17920254552492948"
     ]
+  },
+  {
+    "timestamp": "2026-12-10T19:05:28.495932+00:00",
+    "slot": "morning",
+    "date": "2026-12-10T19:05:28.495404+00:00",
+    "weekday": "thursday",
+    "pillar": "business_strategy",
+    "industry": null,
+    "entity": "Lego",
+    "topic": "The strategic value of intellectual property",
+    "hook_pattern": "Nobody Talks About...",
+    "format": "thread",
+    "topic_tag": "Startups",
+    "is_trend_jack": false,
+    "critique_score": 8.0,
+    "critique_reason": "hook=7 (The hook is punchy and creates immediate curiosity about a hidden business cost.) | spec=9 (Cites exact dates, specific competitor names, and the precise settlement amount of \u00a345,000.) | orig=8 (Most people view Lego as an original invention; framing it as a strategic settlement is a fresh perspective.) | voice=8 (Short, punchy sentences that sound like a founder analyzing a case study over coffee.) | share=8 (High-signal trivia that operators love to share to illustrate the importance of IP clarity.)",
+    "is_x_thread": false,
+    "is_threads_thread": true,
+    "x_posts": [],
+    "threads_posts": [
+      "Nobody talks about the cost of design origins. Founders often assume that early adoption of an existing idea is free.",
+      "The Lego Group began producing interlocking bricks in 1949. These were based on the Kiddicraft Self-Locking Bricks invented by Hilary Page in 1939.",
+      "Lego had received a sample of the Kiddicraft bricks from a supplier. In 1981, they reached an out-of-court settlement with the Page estate for approximately \u00a345,000.",
+      "This settlement allowed for the continued use of the brick design. It did not include the Kiddicraft trademark which was later sold to Fisher-Price.",
+      "Paying for intellectual clarity is a long-term capital allocation strategy. Protecting the core asset eventually costs less than defending an ambiguous origin."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18224851786358392",
+      "18127320509289717",
+      "18013301822781534",
+      "18117588422612900",
+      "17958615873338922"
+    ]
   }
 ]
