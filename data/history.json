@@ -1548,5 +1548,37 @@
       "18117588422612900",
       "17958615873338922"
     ]
+  },
+  {
+    "timestamp": "2026-12-11T20:25:51.880979+00:00",
+    "slot": "morning",
+    "date": "2026-12-11T20:25:51.880470+00:00",
+    "weekday": "friday",
+    "pillar": "tech_for_business",
+    "industry": null,
+    "entity": "Red Hat",
+    "topic": "Scaling through open source contributions",
+    "hook_pattern": "Uncomfortable Truth",
+    "format": "thread",
+    "topic_tag": "Business",
+    "is_trend_jack": false,
+    "critique_score": 8.0,
+    "critique_reason": "hook=8 (Short, punchy, and challenges the standard 'protect your IP' founder mindset.) | spec=9 (Cites exact contribution percentages and specific product transitions like JBoss and OpenShift.) | orig=7 (Connects open-source contribution to market dominance rather than just community goodwill.) | voice=8 (Clean, direct, and avoids corporate jargon; feels like a quick insight shared over a meeting.) | share=8 (High-signal mental model for SaaS founders debating open-core vs. proprietary strategies.)",
+    "is_x_thread": false,
+    "is_threads_thread": true,
+    "x_posts": [],
+    "threads_posts": [
+      "Growth hides in the code you give away. Companies often fear sharing their internal tools publicly. Red Hat contributes 6.5 percent of the Linux kernel changes.",
+      "They rank as the third largest corporate contributor behind Intel and Google. The firm maintains many free software projects alongside their commercial offerings. They acquired the codebases of proprietary products through corporate mergers.",
+      "They replaced Red Hat Virtualization with the OpenShift Virtualization platform.",
+      "Value is not in the code but in the ecosystem you command. Align your product with the infrastructure your users already trust."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18118085032877799",
+      "18147216052716285",
+      "18028377620933113",
+      "18144726988714640"
+    ]
   }
 ]
