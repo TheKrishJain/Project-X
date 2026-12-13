@@ -387,12 +387,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 144,
-    "views": 75,
+    "views": 76,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 75,
+    "score": 76,
     "sample_text": "Simplicity hides the danger of removing too much. Essential features are often the only thing keeping a product from being seen as a comprom"
   },
   {
@@ -484,5 +484,23 @@
     "quotes": 0,
     "score": 98,
     "sample_text": "Nobody talks about the cost of design origins. Founders often assume that early adoption of an existing idea is free."
+  },
+  {
+    "post_id": "18118085032877799",
+    "timestamp": "2026-12-11T20:25:51.880979+00:00",
+    "topic": "Scaling through open source contributions",
+    "pillar": "tech_for_business",
+    "hook": "Uncomfortable Truth",
+    "format": "thread",
+    "topic_tag": "Business",
+    "slot": "morning",
+    "length": 160,
+    "views": 228,
+    "likes": 0,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "score": 273,
+    "sample_text": "Growth hides in the code you give away. Companies often fear sharing their internal tools publicly. Red Hat contributes 6.5 percent of the L"
   }
 ]

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-22T21:13:50.918072+00:00",
+  "updated_at": "2026-12-13T06:11:47.583601+00:00",
   "pillars": {
-    "tech_for_business": 0.64,
-    "marketing_case_study": 1.0,
-    "business_strategy": 0.82,
-    "ai_hack": 1.95,
-    "psychology_insight": 1.22,
+    "tech_for_business": 0.66,
+    "marketing_case_study": 0.8,
+    "business_strategy": 0.83,
+    "ai_hack": 2.0,
+    "psychology_insight": 1.21,
     "motivation": 1.0
   },
   "hooks": {
     "counterintuitive_claim": 1.0,
-    "most_people_think": 1.22,
+    "most_people_think": 1.21,
     "specific_number": 1.0,
     "short_story": 1.0,
     "contrast": 1.0,
@@ -27,8 +27,8 @@
   },
   "formats": {
     "one_liner": 1.0,
-    "short_insight": 1.56,
-    "mini_case_study": 0.51,
-    "thread": 1.5
+    "short_insight": 1.53,
+    "mini_case_study": 0.5,
+    "thread": 1.88
   }
 }

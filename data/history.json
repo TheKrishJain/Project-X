@@ -1580,5 +1580,31 @@
       "18028377620933113",
       "18144726988714640"
     ]
+  },
+  {
+    "timestamp": "2026-12-13T06:11:41.249730+00:00",
+    "slot": "night",
+    "date": "2026-12-13T06:11:41.249213+00:00",
+    "weekday": "sunday",
+    "pillar": "tech_for_business",
+    "industry": null,
+    "entity": "Freshworks",
+    "topic": "Scaling through infrastructure integration",
+    "hook_pattern": "Provocative Question",
+    "format": "mini_case_study",
+    "topic_tag": "Business",
+    "is_trend_jack": false,
+    "critique_score": 7.4,
+    "critique_reason": "hook=7 (Short, punchy, and frames a clear shift in software value.) | spec=8 (Cites the specific acquisition and Freshworks' net income figures.) | orig=7 (The 'plumbing vs. faucet' analogy is a sharp way to describe platform lock-in.) | voice=8 (Direct, no-nonsense tone that fits a founder observing market patterns.) | share=7 (High-signal insight for SaaS operators thinking about product strategy.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "Software value shifts from features to infrastructure. Owning the entire technology stack allows a company to become the default operating system for its users. You win when your product becomes the plumbing rather than just the faucet."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18122847511798103"
+    ]
   }
 ]
