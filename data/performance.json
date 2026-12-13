@@ -441,12 +441,12 @@
     "topic_tag": "Marketing",
     "slot": "morning",
     "length": 271,
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 68,
+    "score": 69,
     "sample_text": "Great branding survives on extreme constraints. Verghese Kurien required the Amul girl mascot to be easy to draw for frequent hand-painted o"
   },
   {
@@ -459,12 +459,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 336,
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 7,
+    "score": 8,
     "sample_text": "Scale logistics before touching new cities.\n\nIn-N-Out Burger opened distribution facilities in Lathrop, California, Phoenix, Arizona, Draper"
   },
   {
@@ -477,12 +477,12 @@
     "topic_tag": "Startups",
     "slot": "morning",
     "length": 117,
-    "views": 38,
+    "views": 40,
     "likes": 0,
     "replies": 4,
     "reposts": 0,
     "quotes": 0,
-    "score": 98,
+    "score": 100,
     "sample_text": "Nobody talks about the cost of design origins. Founders often assume that early adoption of an existing idea is free."
   },
   {
@@ -495,12 +495,12 @@
     "topic_tag": "Business",
     "slot": "morning",
     "length": 160,
-    "views": 228,
+    "views": 229,
     "likes": 0,
     "replies": 3,
     "reposts": 0,
     "quotes": 0,
-    "score": 273,
+    "score": 274,
     "sample_text": "Growth hides in the code you give away. Companies often fear sharing their internal tools publicly. Red Hat contributes 6.5 percent of the L"
   }
 ]
