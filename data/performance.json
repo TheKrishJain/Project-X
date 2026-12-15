@@ -502,5 +502,41 @@
     "quotes": 0,
     "score": 274,
     "sample_text": "Growth hides in the code you give away. Companies often fear sharing their internal tools publicly. Red Hat contributes 6.5 percent of the L"
+  },
+  {
+    "post_id": "18122847511798103",
+    "timestamp": "2026-12-13T06:11:41.249730+00:00",
+    "topic": "Scaling through infrastructure integration",
+    "pillar": "tech_for_business",
+    "hook": "Provocative Question",
+    "format": "mini_case_study",
+    "topic_tag": "Business",
+    "slot": "night",
+    "length": 236,
+    "views": 615,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "score": 615,
+    "sample_text": "Software value shifts from features to infrastructure. Owning the entire technology stack allows a company to become the default operating s"
+  },
+  {
+    "post_id": "18135269719697596",
+    "timestamp": "2026-12-13T18:32:58.897176+00:00",
+    "topic": "Early Growth Through Outsourcing",
+    "pillar": "business_strategy",
+    "hook": "Counterintuitive Claim",
+    "format": "mini_case_study",
+    "topic_tag": "Startups",
+    "slot": "morning",
+    "length": 333,
+    "views": 86,
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "score": 106,
+    "sample_text": "Outsource the work to survive the start.\n\nMarvel Comics relied on an outside packager called Funnies, Inc. to provide content for their firs"
   }
 ]
