@@ -369,12 +369,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 311,
-    "views": 72,
+    "views": 73,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 72,
+    "score": 73,
     "sample_text": "Scale often hides in simple product choices.\n\nMaruti Motors Limited planned to produce a small car priced at Rs 8,000. The final vehicle rem"
   },
   {
@@ -387,12 +387,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 144,
-    "views": 76,
+    "views": 77,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 76,
+    "score": 77,
     "sample_text": "Simplicity hides the danger of removing too much. Essential features are often the only thing keeping a product from being seen as a comprom"
   },
   {
@@ -405,12 +405,12 @@
     "topic_tag": "Startups",
     "slot": "morning",
     "length": 205,
-    "views": 112,
+    "views": 113,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 112,
+    "score": 113,
     "sample_text": "Scale requires building your own pipes. Owning the underlying infrastructure creates a moat that competitors cannot easily bypass. True leve"
   },
   {
@@ -423,12 +423,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 240,
-    "views": 185,
+    "views": 187,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 185,
+    "score": 187,
     "sample_text": "Growth often hides in your existing technical stack. Fujifilm developed computed radiography to reduce radiation exposure for both technicia"
   },
   {
@@ -441,12 +441,12 @@
     "topic_tag": "Marketing",
     "slot": "morning",
     "length": 271,
-    "views": 64,
+    "views": 65,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 69,
+    "score": 70,
     "sample_text": "Great branding survives on extreme constraints. Verghese Kurien required the Amul girl mascot to be easy to draw for frequent hand-painted o"
   },
   {
@@ -459,12 +459,12 @@
     "topic_tag": "Startups",
     "slot": "night",
     "length": 336,
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 8,
+    "score": 9,
     "sample_text": "Scale logistics before touching new cities.\n\nIn-N-Out Burger opened distribution facilities in Lathrop, California, Phoenix, Arizona, Draper"
   },
   {
@@ -477,12 +477,12 @@
     "topic_tag": "Startups",
     "slot": "morning",
     "length": 117,
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "replies": 4,
     "reposts": 0,
     "quotes": 0,
-    "score": 100,
+    "score": 101,
     "sample_text": "Nobody talks about the cost of design origins. Founders often assume that early adoption of an existing idea is free."
   },
   {
@@ -495,12 +495,12 @@
     "topic_tag": "Business",
     "slot": "morning",
     "length": 160,
-    "views": 230,
+    "views": 232,
     "likes": 0,
     "replies": 3,
     "reposts": 0,
     "quotes": 0,
-    "score": 275,
+    "score": 277,
     "sample_text": "Growth hides in the code you give away. Companies often fear sharing their internal tools publicly. Red Hat contributes 6.5 percent of the L"
   },
   {
@@ -513,12 +513,12 @@
     "topic_tag": "Business",
     "slot": "night",
     "length": 236,
-    "views": 615,
+    "views": 618,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 615,
+    "score": 618,
     "sample_text": "Software value shifts from features to infrastructure. Owning the entire technology stack allows a company to become the default operating s"
   },
   {
@@ -531,12 +531,12 @@
     "topic_tag": "Startups",
     "slot": "morning",
     "length": 333,
-    "views": 87,
+    "views": 105,
     "likes": 1,
     "replies": 1,
     "reposts": 0,
     "quotes": 0,
-    "score": 107,
+    "score": 125,
     "sample_text": "Outsource the work to survive the start.\n\nMarvel Comics relied on an outside packager called Funnies, Inc. to provide content for their firs"
   },
   {
@@ -549,12 +549,30 @@
     "topic_tag": "Business",
     "slot": "night",
     "length": 208,
-    "views": 433,
+    "views": 435,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
-    "score": 433,
+    "score": 435,
     "sample_text": "Simple tools often beat complex systems. Unified Payments Interface processes 640 million transactions every day, surpassing Visa at 639 mil"
+  },
+  {
+    "post_id": "17974390823964482",
+    "timestamp": "2026-12-16T22:41:19.478267+00:00",
+    "topic": "Retail growth through low-cost supply",
+    "pillar": "business_strategy",
+    "hook": "Post-Mortem Opener",
+    "format": "thread",
+    "topic_tag": "Startups",
+    "slot": "night",
+    "length": 149,
+    "views": 229,
+    "likes": 0,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "score": 289,
+    "sample_text": "Low margins require high volume discipline.\n\nFounders often chase profit per unit instead of total velocity. This trap kills growth before i"
   }
 ]

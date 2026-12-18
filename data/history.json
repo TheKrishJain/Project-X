@@ -1692,5 +1692,31 @@
       "17918235576668535",
       "17926200606523668"
     ]
+  },
+  {
+    "timestamp": "2026-12-18T19:46:54.129565+00:00",
+    "slot": "night",
+    "date": "2026-12-18T19:46:54.129064+00:00",
+    "weekday": "friday",
+    "pillar": "business_strategy",
+    "industry": null,
+    "entity": "Nokia",
+    "topic": "Pivot strategy of Nokia",
+    "hook_pattern": "Before / After",
+    "format": "short_insight",
+    "topic_tag": "Startups",
+    "is_trend_jack": false,
+    "critique_score": 7.4,
+    "critique_reason": "hook=7 (The contrast between pulp mills and mobile networks creates immediate curiosity.) | spec=8 (Correctly identifies the Microsoft divestiture and the Alcatel-Lucent acquisition as the pivot point.) | orig=7 (Frames a corporate history lesson as a sharp mental model about scalability.) | voice=8 (Punchy, direct, and avoids unnecessary corporate jargon.) | share=7 (Operators appreciate the reminder that survival requires killing your own darlings.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "From pulp mills to mobile network infrastructure.\n\nNokia shifted focus after selling its mobile phone business to Microsoft in 2014. It acquired Alcatel-Lucent to reorient toward network equipment and technology licensing. A business is only as valuable as its ability to abandon what no longer scales."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "17942665737409109"
+    ]
   }
 ]
