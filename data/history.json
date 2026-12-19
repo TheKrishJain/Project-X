@@ -1718,5 +1718,31 @@
     "threads_post_ids": [
       "17942665737409109"
     ]
+  },
+  {
+    "timestamp": "2026-12-19T19:25:46.820886+00:00",
+    "slot": "night",
+    "date": "2026-12-19T19:25:46.820348+00:00",
+    "weekday": "saturday",
+    "pillar": "business_strategy",
+    "industry": null,
+    "entity": "Amazon Web Services",
+    "topic": "Cloud infrastructure and pay-as-you-go billing",
+    "hook_pattern": "Contrarian Rule",
+    "format": "short_insight",
+    "topic_tag": "Startups",
+    "is_trend_jack": false,
+    "critique_score": 7.0,
+    "critique_reason": "hook=7 (Strong contrarian opening that challenges the common obsession with asset ownership.) | spec=8 (Cites the exact 31% market share and correctly identifies the metered billing mechanic.) | orig=6 (The insight is solid but leans slightly toward standard SaaS-era wisdom.) | voice=7 (Clean and punchy, though it could be slightly more conversational to hit the Mumbai founder tone.) | share=7 (Useful mental model for founders deciding between CapEx and OpEx models.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "Ownership is often a vanity metric for startups. This model frees companies from managing hardware while they scale."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18134601790851289"
+    ]
   }
 ]
