@@ -1796,5 +1796,31 @@
     "threads_post_ids": [
       "18041763113897896"
     ]
+  },
+  {
+    "timestamp": "2026-12-29T00:14:50.934752+00:00",
+    "slot": "night",
+    "date": "2026-12-29T00:14:50.934177+00:00",
+    "weekday": "tuesday",
+    "pillar": "tech_for_business",
+    "industry": null,
+    "entity": "Zapier",
+    "topic": "Scaling through automation and remote operations",
+    "hook_pattern": "One-Line Observation",
+    "format": "short_insight",
+    "topic_tag": "Business",
+    "is_trend_jack": false,
+    "critique_score": 7.2,
+    "critique_reason": "hook=7 (Short, punchy, and frames software as a utility rather than a mystery.) | spec=8 (Names the founders and the specific scale of 9,000+ integrations.) | orig=6 (The 'productize your own labor' concept is a classic founder trope, though well-executed here.) | voice=8 (Clean, direct, and avoids the fluff typical of startup content.) | share=7 (Strong mental model for early-stage founders looking for product-market fit.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "Software is just a repeated manual task. Wade Foster and Mike Knoop built Zapier after noticing they were frequently using the same connectors for freelance work. True leverage comes from productizing your own repetitive labor."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18138314371749751"
+    ]
   }
 ]
