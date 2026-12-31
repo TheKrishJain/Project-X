@@ -1822,5 +1822,31 @@
     "threads_post_ids": [
       "18138314371749751"
     ]
+  },
+  {
+    "timestamp": "2026-12-31T21:45:06.449704+00:00",
+    "slot": "night",
+    "date": "2026-12-31T21:45:06.449111+00:00",
+    "weekday": "thursday",
+    "pillar": "tech_for_business",
+    "industry": null,
+    "entity": "Salesforce",
+    "topic": "Salesforce subscription business model evolution",
+    "hook_pattern": "Post-Mortem Opener",
+    "format": "short_insight",
+    "topic_tag": "Business",
+    "is_trend_jack": false,
+    "critique_score": 7.2,
+    "critique_reason": "hook=6 (It is punchy and under 12 words, but a bit abstract to stop a fast scroll.) | spec=8 (Naming the Siebel Systems protest provides a concrete, verifiable historical detail.) | orig=7 (Connecting the protest to the 'daily utility' shift is a sharp observation on SaaS psychology.) | voice=8 (Short, punchy sentences that sound like a founder sharing a quick lesson over coffee.) | share=7 (The anecdote about the protest is a great 'did you know' fact that operators enjoy sharing.)",
+    "is_x_thread": false,
+    "is_threads_thread": false,
+    "x_posts": [],
+    "threads_posts": [
+      "Software is a bet on long term habits. They even used actors to protest legacy systems outside a Siebel Systems conference. Recurring revenue works best when you turn a product into a daily utility."
+    ],
+    "x_post_ids": [],
+    "threads_post_ids": [
+      "18128774231065450"
+    ]
   }
 ]
